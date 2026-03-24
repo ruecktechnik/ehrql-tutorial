@@ -28,7 +28,8 @@
                 "ms-python.python",
                 "ms-toolsai.jupyter",
                 "ms-toolsai.jupyter-renderers",
-                "bennettoxford.opensafely"
+                "bennettoxford.opensafely",
+                "vscodevim.vim"
             ]
         },
     },
